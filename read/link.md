@@ -18,6 +18,7 @@ has_children: true
 | [Download](https://pomelo.fedora.tw/download) |
 | Releases  / [API](https://pomelo.fedora.tw/api/releases/latest) |
 | [Manual](https://pomelo.fedora.tw/manual) |
+| GitHub / [pomelo-desktop](https://github.com/pomelo-os/pomelo-desktop) |
 
 
 
