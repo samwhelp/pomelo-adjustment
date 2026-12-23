@@ -1,1 +1,0 @@
-https://pomelo.fedora.tw/download/pomelo-0.41-fedora45-x86_64.tar.gz
